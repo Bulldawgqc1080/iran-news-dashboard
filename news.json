@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29 00:53 UTC",
-  "total": 19,
+  "updated": "2026-11-29 08:04 UTC",
+  "total": 22,
   "stories": [
     {
       "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
@@ -53,9 +53,9 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
       "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "description": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+      "description": "Iran&#039;s army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
       "date": "Sun, 29 Nov 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -71,6 +71,26 @@
       "region": "me",
       "color": "#ffbe0b",
       "bias": "Medium"
+    },
+    {
+      "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
+      "link": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+      "description": "A send-off ceremony was held for Pakistan Army troops heading to Saudi Arabia to bolster the kingdom’s defence capabilities, Inter-Services Public Relations (ISPR) said on Sunday. ISPR said the ceremony took place on Saturday, a day after the Makkah Defence Alliance’s top decisio...",
+      "date": "Sun, 29 Nov 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Saudis strike Sanaa, Houthis target Riyadh",
+      "link": "https://www.dawn.com/news/2047754/saudis-strike-sanaa-houthis-target-riyadh",
+      "description": "• Air defences down Riyadh-bound cruise missile • Rebels say Sanaa strike wounds 13• Somali pirates briefly hijack UAE ship off Yemen RIYADH: Saudi Arabia and Yemen’s Houthi rebels traded fresh attacks targeting each other’s capitals on Saturday, with the kingdom saying it shot d...",
+      "date": "Sun, 29 Nov 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
       "title": "Trump scares Europe with spectre of nuclear holocaust",
@@ -103,11 +123,11 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Makkah pact nations review regional security, condemn Houthi attacks on Saudi Arabia",
-      "link": "https://www.dawn.com/news/2047415/makkah-pact-nations-review-regional-security-condemn-houthi-attacks-on-saudi-arabia",
-      "description": "A meeting of the Makkah Joint Defence Agreement’s top decision-making body on Friday reviewed the regional security situation and condemned “persistent and heinous” Houthi attacks on Saudi Arabia. A meeting of the Strategic Political and Defence Committee (SPDC) was held in the f...",
-      "date": "Fri, 27 Nov 2026",
-      "source": "Dawn",
+      "title": "Iran urges Iraq to reject U.S. interference in cross-border trade",
+      "link": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+      "description": "The U.S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month",
+      "date": "Sun, 29 Nov 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -163,30 +183,40 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Saudi strike kills 11 in Yemen, reports Houthi media",
-      "link": "https://www.thehindu.com/news/international/saudi-strike-kills-11-in-yemen-reports-houthi-media/article71752134.ece",
-      "description": "The latest incidents came a day after a deadly Houthi attack on a Saudi oil refinery, and add to a growing tally of violence since Yemen's civil war reignited over the summer",
-      "date": "Fri, 27 Nov 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Bushehr NPP’s Unit 1 reconnected to Iran’s power grid after refuelling",
-      "link": "https://tass.com/world/2226475",
-      "description": "Technical inspections, repairs, and equipment servicing are also carried out annually during refueling to boost operational efficiency",
-      "date": "Sat, 28 Nov 2026",
+      "title": "Russia awaits mutual recognition of economic operators from Iran — Customs",
+      "link": "https://tass.com/politics/2226557",
+      "description": "The relevant intergovernmental agreement was signed on May 17, 2023",
+      "date": "Sun, 29 Nov 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
       "bias": "Very High"
     },
     {
-      "title": "Opponent of EU anti-Russian sanctions wins primaries of Cyprus’ DISY party",
-      "link": "https://tass.com/world/2226457",
-      "description": "Averof Neofytou, who led DISY from 2013 to 2023, received 70.48% of the votes",
-      "date": "Sat, 28 Nov 2026",
+      "title": "CSTO maintains regular constructive dialogue with Iran — secretary-general",
+      "link": "https://tass.com/world/2226505",
+      "description": "During contacts, both sides have reaffirmed their mutual interest in continuing working-level consultations on regional security in developing their dialogue, Taalatbek Masadykov said",
+      "date": "Sun, 29 Nov 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "Iran could use Starlink to attack US facilities in Middle East — WP",
+      "link": "https://tass.com/world/2226503",
+      "description": "According to the newspaper, Iran may have used Starlink to strike targets including a US military facility in Kuwait",
+      "date": "Sun, 29 Nov 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "Arab coalition intercepts Houthi ballistic missile over Riyadh",
+      "link": "https://tass.com/world/2226491",
+      "description": "Earlier, two ballistic missiles were reported to have been intercepted over the kingdom’s western regions",
+      "date": "Sun, 29 Nov 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
