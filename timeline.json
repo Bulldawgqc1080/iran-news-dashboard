@@ -1,25 +1,37 @@
 {
-  "updated": "2026-11-30 16:29 UTC",
-  "total": 7,
+  "updated": "2026-12-01 07:24 UTC",
+  "total": 8,
   "events": [
     {
-      "date": "2026-11-30",
-      "dateDisplay": "Nov 30, 2026",
-      "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-      "link": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
+      "date": "2026-12-01",
+      "dateDisplay": "Dec 01, 2026",
+      "title": "An Iran-US deal is still possible",
+      "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
       "sources": [
-        "France 24"
+        "Al Jazeera"
       ],
       "sourceCount": 1,
       "type": "framing"
     },
     {
+      "date": "2026-11-30",
+      "dateDisplay": "Nov 30, 2026",
+      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+      "sources": [
+        "BBC",
+        "NPR News"
+      ],
+      "sourceCount": 2,
+      "type": "govt"
+    },
+    {
       "date": "2026-11-29",
       "dateDisplay": "Nov 29, 2026",
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "sources": [
-        "NPR News"
+        "BBC"
       ],
       "sourceCount": 1,
       "type": "framing"
