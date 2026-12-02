@@ -1,17 +1,29 @@
 {
-  "updated": "2026-12-01 07:24 UTC",
-  "total": 8,
+  "updated": "2026-12-02 05:09 UTC",
+  "total": 9,
   "events": [
     {
-      "date": "2026-12-01",
-      "dateDisplay": "Dec 01, 2026",
-      "title": "An Iran-US deal is still possible",
-      "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+      "date": "2026-12-02",
+      "dateDisplay": "Dec 02, 2026",
+      "title": "Iran threatens Gulf oil exports as Trump says he\u2019s not looking for a deal",
+      "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
       "sources": [
         "Al Jazeera"
       ],
       "sourceCount": 1,
       "type": "framing"
+    },
+    {
+      "date": "2026-12-01",
+      "dateDisplay": "Dec 01, 2026",
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "sources": [
+        "BBC",
+        "NPR News"
+      ],
+      "sourceCount": 2,
+      "type": "govt"
     },
     {
       "date": "2026-11-30",
