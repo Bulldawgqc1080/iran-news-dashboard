@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-02 05:09 UTC",
-  "total": 30,
+  "updated": "2026-12-03 05:50 UTC",
+  "total": 27,
   "stories": [
+    {
+      "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+      "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+      "description": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+      "date": "Wed, 02 Dec 2026",
+      "source": "NPR News",
+      "region": "us",
+      "color": "#3a86ff",
+      "bias": "Low"
+    },
     {
       "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
       "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
@@ -13,14 +23,14 @@
       "bias": "Low"
     },
     {
-      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-      "description": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-      "date": "Mon, 30 Nov 2026",
-      "source": "NPR News",
-      "region": "us",
-      "color": "#3a86ff",
-      "bias": "Low"
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "date": "Wed, 02 Dec 2026",
+      "source": "BBC",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
     },
     {
       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
@@ -83,29 +93,29 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Hezbollah supporters take to Beirut streets over explosives court referral",
-      "link": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
-      "description": "Lebanon’s cabinet on Tuesday referred the seizure of Hezbollah explosives to a special judicial body, prompting protests by the Iran-backed group’s supporters who blocked roads around Beirut. The army said a soldier was struck by a car and killed during the unrest, amid mounting ...",
-      "date": "Tue, 01 Dec 2026",
+      "title": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
+      "link": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions",
+      "description": "A Russian strike on a bus station in the Ukrainian city of Kharkiv killed six people and wounded at least 13 others on Wednesday, President Volodymyr Zelenskiy said, urging ​tougher sanctions ‌against Moscow. The strike on the busy station came in the morning, when many people ⁠w...",
+      "date": "Wed, 02 Dec 2026",
       "source": "France 24",
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
     },
     {
-      "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
-      "link": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
-      "description": "At least 60 Yemeni soldiers were killed and more than 150 wounded in a Houthi missile attack near Saudi Arabia’s southern border, according to Yemeni military sources. The strike marks a major escalation in the renewed conflict between the Iran-backed Houthis and Aden's Saudi-sup...",
-      "date": "Tue, 01 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
-      "bias": "Low-Med"
+      "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+      "description": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower.",
+      "date": "Thu, 03 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
     },
     {
-      "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-      "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-      "description": "Iran&#039;s parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
+      "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+      "link": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
+      "description": "US senators are days away from voting on a resolution to block a civilian nuclear agreement with Saudi Arabia.",
       "date": "Wed, 02 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -113,99 +123,89 @@
       "bias": "Medium"
     },
     {
-      "title": "Lebanese soldier killed during Hezbollah protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
-      "description": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
-      "date": "Wed, 02 Dec 2026",
-      "source": "Al Jazeera",
+      "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait: report",
+      "link": "https://www.arabnews.com/world/army-made-every-effort-to-prevent-deaths-from-iranian-drone-in-kuwait-report-3015007",
+      "description": "WASHINGTON: An Army review of the deadliest attack in the Iran war that killed six soldiers stationed at a commercial port in Kuwait concluded “every effort” was made to prevent casualties, though the US military’s radar did not detect the drone, according to an Army report obtai...",
+      "date": "Thu, 03 Dec 2026",
+      "source": "Arab News",
       "region": "me",
       "color": "#ffbe0b",
-      "bias": "Medium"
+      "bias": "High"
     },
     {
-      "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
-      "description": "Saudi Arabia and Qatar sign a defence pact to strengthen \"joint coordination\" amid heightened regional tensions.",
-      "date": "Wed, 02 Dec 2026",
-      "source": "Al Jazeera",
+      "title": "Four injured as debris from intercepted Houthi missile falls on Riyadh tower",
+      "link": "https://www.arabnews.com/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3015004",
+      "description": "Saudi air defenses successfully intercepted a Houthi cruise missile targeting Riyadh early Thursday, part of an ongoing series of assaults by the Iran-backed militia. Despite debris from the missile falling on an office tower, there were no reported casualties or damage, as coali...",
+      "date": "Thu, 03 Dec 2026",
+      "source": "Arab News",
       "region": "me",
       "color": "#ffbe0b",
-      "bias": "Medium"
+      "bias": "High"
     },
     {
-      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-      "link": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
-      "description": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.",
-      "date": "Tue, 01 Dec 2026",
-      "source": "Al Jazeera",
+      "title": "Houthi drone attack on tent kills 4 children in Yemen",
+      "link": "https://www.arabnews.com/middle-east/houthi-drone-attack-on-tent-kills-4-children-in-yemen-3015001",
+      "description": "RIYADH: Four children have been killed by a Houthi drone attack on a tent housing a displaced family, Yemen's military said on early Thursday. The deceased were from the family of Atef Hassan Haidara Al-Subaihi, the military statement said. The attack in the Khabt Al-Rujaa area o...",
+      "date": "Wed, 02 Dec 2026",
+      "source": "Arab News",
       "region": "me",
       "color": "#ffbe0b",
-      "bias": "Medium"
+      "bias": "High"
     },
     {
-      "title": "Israeli settler attacks on West Bank churches spark outcry",
-      "link": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
-      "description": "TAYBEH: Israeli settlers set fire to three churches, smashing Christmas decorations and spraying anti-Christian slogans, in a string of attacks on Tuesday in the West Bank that drew unanimous condemnation from Israeli politicians as well as the US ambassador. The overnight attack...",
+      "title": "What the unrest in Beirut reveals about Hezbollah’s grip on Lebanon",
+      "link": "https://www.arabnews.com/middle-east/what-the-unrest-in-beirut-reveals-about-hezbollahs-grip-on-lebanon-3014883",
+      "description": "The unrest in Beirut following the Lebanese Cabinet's decision to refer a case involving Hezbollah members to the Judicial Council highlights the shifting balance of power in Lebanon, as the state attempts to reassert its authority. Despite Hezbollah's threats and protests, the s...",
       "date": "Wed, 02 Dec 2026",
-      "source": "Dawn",
+      "source": "Arab News",
       "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "color": "#ffbe0b",
+      "bias": "High"
     },
     {
-      "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
-      "link": "https://www.dawn.com/news/2048447/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
-      "description": "DUBAI: Houthis launched a missile attack overnight that killed 60 Yemeni soldiers across the Saudi border, three Yemeni military sources said on Tuesday, one of the deadliest attacks in weeks. The attack also wounded more than 150 troops, the sources said, as renewed conflict int...",
+      "title": "‘Houthis are attacking all of us,’ US envoy tells UN, demands Iran be held accountable",
+      "link": "https://www.arabnews.com/middle-east/houthis-are-attacking-all-of-us-us-envoy-tells-un-demands-iran-be-held-accountable-3014993",
+      "description": "NEW YORK CITY: The Houthis “are attacking all of us,” the US ambassador to the UN, Mike Waltz, told the Security Council on Wednesday. He accused the Iran-backed militia of waging war on the world economy as well as the people of Yemen, and called for Tehran to be held accountabl...",
       "date": "Wed, 02 Dec 2026",
-      "source": "Dawn",
+      "source": "Arab News",
       "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "color": "#ffbe0b",
+      "bias": "High"
     },
     {
-      "title": "Chuck Schumer defeats leftist challenge to lead US Senate Democrats",
-      "link": "https://www.dawn.com/news/2048358/chuck-schumer-defeats-leftist-challenge-to-lead-us-senate-democrats",
-      "description": "Veteran US Senator Chuck Schumer won another term as Democratic leader on Tuesday, defeating a challenge from left-wing Chris Van Hollen as the party grapples with how to use its newfound power against President Donald Trump. Democrats chose the 76-year-old New Yorker in a closed...",
-      "date": "Tue, 01 Dec 2026",
-      "source": "Dawn",
+      "title": "Iraqi prime minister, Iranian president discuss efforts to bolster stability, office says",
+      "link": "https://www.arabnews.com/middle-east/iraqi-prime-minister-iranian-president-discuss-efforts-to-bolster-stability-office-says-3014986",
+      "description": "Iraqi Prime Minister Ali Al-Zaidi and Iranian President Masoud Pezeshkian discussed regional stability and developments during a phone call. Pezeshkian invited Al-Zaidi to the Economic Cooperation Organization summit in Tehran.",
+      "date": "Wed, 02 Dec 2026",
+      "source": "Arab News",
       "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Nvidia's Huang tells Congress he did not believe Alice Huang was a Chinese intelligence operative",
-      "link": "https://www.dawn.com/news/2048354/nvidias-huang-tells-congress-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative",
-      "description": "Nvidia chief executive Jensen Huang told Congress on Tuesday he did not believe he had given secrets away during an affair with a suspected Chinese spy, in a scandal roiling one of the world’s most valuable companies and raising questions about US national security. Huang — weari...",
-      "date": "Tue, 01 Dec 2026",
-      "source": "Dawn",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
-      "link": "https://www.dawn.com/news/2048343/israel-committed-war-crimes-of-murder-and-forcible-transfer-in-lebanon-un-investigation-says",
-      "description": "A UN investigation found on Tuesday that Israel committed war crimes in Lebanon this year, citing examples of the mass forcible transfer of people in the south and lethal drone strikes on civilians such as uniformed rescue workers. Fighting between Israel and Hezbollah flared up ...",
-      "date": "Tue, 01 Dec 2026",
-      "source": "Dawn",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
-      "link": "https://www.dawn.com/news/2048337/israels-eisenkot-speaks-to-trump-as-netanyahu-plans-last-stand",
-      "description": "Gadi Eisenkot, who hopes to form Israel’s next government within days, said on Tuesday he had a friendly call with US President Donald Trump as incumbent Israeli Prime Minister Benjamin Netanyahu called supporters to a rally in a last-ditch attempt to stay in power. Netanyahu, wh...",
-      "date": "Tue, 01 Dec 2026",
-      "source": "Dawn",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "color": "#ffbe0b",
+      "bias": "High"
     },
     {
       "title": "Lebanon government hardens stance on Hezbollah despite street protests",
       "link": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece",
       "description": "Lebanon’s army said a soldier was hit by a car and killed during the unrest, while Prime Minister Nawaf Salam pledged the perpetrator would face justice",
+      "date": "Wed, 02 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Houthi media report Saudi strikes on several cities in Yemen",
+      "link": "https://www.thehindu.com/news/international/houthi-media-report-saudi-strikes-on-several-cities-in-yemen/article71768041.ece",
+      "description": "The coalition has not confirmed the operations, while Yemen’s government forces said they carried out 19 airstrikes on Houthi positions in Taiz and Lahj",
+      "date": "Wed, 02 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
+      "link": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
+      "description": "Dozens of other service members were wounded when the Iranian drone hit a U.S. outpost at Port Shuaiba, Kuwait, on March 1, 2026, the day after the U.S. and Israel launched the war against Iran",
       "date": "Wed, 02 Dec 2026",
       "source": "The Hindu",
       "region": "me",
@@ -243,60 +243,30 @@
       "bias": "Low-Med"
     },
     {
-      "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-      "link": "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
-      "description": "The findings in a new report also cite “indiscriminate and targeted attacks” by the militant group Hezbollah in northern Israel that could amount to war crimes",
-      "date": "Tue, 01 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Four injured after debris from Houthi missile hit office building in Riyadh",
+      "link": "https://tass.com/world/2228633",
+      "description": "The armed confrontation between Saudi-backed government forces and Houthi rebels has been under way in Yemen since August 2014",
+      "date": "Thu, 03 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
-      "title": "Israel's Eisenkot speaks with Trump as coalition talks gain steam",
-      "link": "https://www.thehindu.com/news/international/israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/article71764328.ece",
-      "description": "In ⁠a statement, Mr. Eisenkot’s office ⁠said the two men “discussed confronting the Iranian threat, disarming Hamas, expanding ​the Abraham Accords, ‌and other strategic issues”",
-      "date": "Tue, 01 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Saudi-led coalition shoots down Houthi ballistic missile over Riyadh",
+      "link": "https://tass.com/world/2228611",
+      "description": "No casualties were immediately reported",
+      "date": "Thu, 03 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
-      "title": "US air defenses failed to detect Iranian drone that killed six troops in attack — WP",
-      "link": "https://tass.com/world/2227957",
-      "description": "According to the newspaper’s sources among the survivors of the attack, the generals overseeing their unit \"ignored intelligence warning that Port Shuaiba was a probable target,\" and the army failed to provide additional drone defenses",
+      "title": "Lebanese military pushes Hezbollah supporters out of downtown Beirut — media",
+      "link": "https://tass.com/world/2228591",
+      "description": "Lebanese soldiers clashed with Hezbollah supporters, who had entered Riad Al Solh Square overnight, and pushed them away from the government palace",
       "date": "Wed, 02 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "French regulator orders social networks to block accounts of several Russian media outlets",
-      "link": "https://tass.com/world/2227937",
-      "description": "The Regulatory Authority for Audiovisual and Digital Communication also ordered to block accounts of several individuals subject to EU sanctions",
-      "date": "Tue, 01 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "US reconnaissance drone spotted over Persian Gulf",
-      "link": "https://tass.com/world/2227931",
-      "description": "According to a source in air traffic control services, flights by Northrop Grumman MQ-4C Triton drones have once again been actively recorded in the Middle East over the past few days",
-      "date": "Tue, 01 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Russia highly values Pakistan’s role in encouraging dialogue between US, Iran",
-      "link": "https://tass.com/politics/2227857",
-      "description": "The parties highlighted the importance of resolving all issues through diplomacy",
-      "date": "Tue, 01 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
