@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T14:50:48.412Z",
+  "lastUpdated": "2026-12-12T07:34:53.786Z",
   "operation": {
     "name": "Operation Epic Fury",
     "start": "2026-02-28T00:00:00Z"
@@ -9,13 +9,13 @@
     "baselineWindowDays": 6,
     "ongoingPerDayUsd": 1000000000,
     "method": "baseline_plus_daily_burn",
-    "estimatedTotalUsd": 291918615880
+    "estimatedTotalUsd": 292615900301
   },
   "casualties": {
     "us": {
       "killed": {
         "value": 13,
-        "asOf": "2026-12-11T14:50:48.412Z",
+        "asOf": "2026-12-12T07:34:53.786Z",
         "sourceId": "dod-centcom-rss",
         "confidence": "high"
       },
@@ -66,21 +66,21 @@
     }
   },
   "energy": {
-    "usGasNationalAvgUsd": 3.464,
-    "usGasChangeSinceStartUsd": 0.45,
-    "brentUsdPerBbl": 84.73,
-    "brentChangePct24h": -6.04,
-    "asOf": "2026-12-11T14:50:47.961Z",
-    "gasSeriesDate": "2026-12-07",
+    "usGasNationalAvgUsd": 3.4514,
+    "usGasChangeSinceStartUsd": -0.51,
+    "brentUsdPerBbl": 84.77,
+    "brentChangePct24h": -6,
+    "asOf": "2026-12-12T07:34:53.098Z",
+    "gasSeriesDate": "2026-12-12",
     "gasBaselineDate": "2026-03-02",
-    "gasSource": "fred-gasregw",
+    "gasSource": "aaa-national-average",
     "brentSource": "oilprice-brent",
     "usGasBaselineUsd": 3.961,
-    "gasSourceLabel": "FRED weekly national average",
-    "gasMethod": "weekly_series"
+    "gasSourceLabel": "AAA national average",
+    "gasMethod": "daily_snapshot"
   },
   "quality": {
-    "generatedAt": "2026-12-11T14:50:48.412Z",
+    "generatedAt": "2026-12-12T07:34:53.786Z",
     "staleThresholdHours": 48,
     "casualties": {
       "usStale": false,
