@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-13 16:49 UTC",
+  "updated": "2026-12-14 06:51 UTC",
   "total": 27,
   "stories": [
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "date": "Wed, 09 Dec 2026",
-      "source": "BBC",
-      "region": "eu",
-      "color": "#06d6a0",
-      "bias": "Low-Med"
+      "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+      "description": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
+      "date": "Sun, 13 Dec 2026",
+      "source": "NPR News",
+      "region": "us",
+      "color": "#3a86ff",
+      "bias": "Low"
     },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -33,6 +33,16 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "date": "Wed, 09 Dec 2026",
+      "source": "BBC",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
       "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
@@ -43,9 +53,19 @@
       "bias": "Low-Med"
     },
     {
-      "title": "2024 pagers explosives victims turn to theatre",
-      "link": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-      "description": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wounded in the blasts. In...",
+      "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
+      "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+      "description": "Iran’s Revoloutionary Guards on Monday said it had targeted a US drone communications centre in Kuwait. This is the first time in weeks that Iran conducts an attack in Kuwait. Follow our live blog for all the latest news on the development in the Middle East.",
+      "date": "Mon, 14 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Israel's Eisenkot expected to meet Trump in Florida later this month",
+      "link": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
+      "description": "Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in Gaza, officials said. The meeting would be the first between Trump ‌and Eisenkot since the former Israeli military chief ⁠of ...",
       "date": "Sun, 13 Dec 2026",
       "source": "France 24",
       "region": "eu",
@@ -53,74 +73,64 @@
       "bias": "Low-Med"
     },
     {
-      "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-      "link": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
-      "description": "From Hezbollah supporters blocking major roads in and around Beirut to heavy rains and floods in Ecuador, the Israeli parliament voting on a new government and a blast in Serbia that killed hundreds, FRANCE 24 looks back at some of the week’s most striking images.",
-      "date": "Sun, 13 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
+      "title": "Iran claims drone attack on Kuwaiti airbase",
+      "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+      "description": "Iran&#039;s IRGC says Kuwait&#039;s Ali ⁠Al Salem airbase is used to guide US drones.",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+      "description": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+      "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+      "description": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "description": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting &#039;oil smuggling&#039; in Hormuz Strait.",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "‘Era of globalism is over,’ Vance tells CEOs at G20",
+      "link": "https://www.dawn.com/news/2051097/era-of-globalism-is-over-vance-tells-ceos-at-g20",
+      "description": "DORAL (Florida): US Vice President JD Vance proclaimed the end of globalism in an address to US industry executives in Florida ahead of G20 leaders summit, and said companies needed to better reward employees or face revolt. Vance, 42, who has sought to position himself as Presid...",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
       "bias": "Low-Med"
     },
     {
-      "title": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
-      "link": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
-      "description": "World leaders, including French President Emmanuel Macron, arrive in Miami on Sunday for a G20 summit hosted by US President Donald Trump. The agenda will be dominated by the fallout of the Ukraine and Iran wars, but notably Ukraine's Volodymyr Zelensky has not been invited. Russ...",
-      "date": "Sun, 13 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
+      "title": "Israel PM Eisenkot rejects plan to attack Iran",
+      "link": "https://www.dawn.com/news/2051087/israel-pm-eisenkot-rejects-plan-to-attack-iran",
+      "description": "JERUSALEM: Israeli Prime Minister Gadi Eisenkot has reje­cted a proposed large-scale military attack on Iran that had reportedly been approved at the request of Ben­jamin Netanyahu’s cabinet, Israeli television Channel 14 reported. According to the report, Eise­n­kot’s team had l...",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
       "bias": "Low-Med"
-    },
-    {
-      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-      "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-      "description": "Yemen's Houthis said Saturday that they had carried out several strikes on Saudi Arabia, targeting the capital Riyadh, the port of Jeddah, and a Saudi pipeline. Yemeni authorities reported four deaths in an attack from the Iran-backed group on coastguards in Aden, in the south of...",
-      "date": "Sat, 12 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-      "link": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
-      "description": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
-      "description": "Fuad Hussein says balancing relationships with Tehran and Washington is key to regional stability.",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-      "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
-      "description": "Yemen&#039;s armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-      "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-      "description": "Hezbollah is worried the referral of the case is &#039;existential&#039;, analysts say.",
-      "date": "Sun, 13 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
     },
     {
       "title": "Americans show solidarity with Muslims as Milwaukee mosque shooting, rising threats compound fears",
@@ -163,11 +173,41 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iranian Supreme Leader Mojtaba Khamenei rejects calls to act as top Shia authority",
-      "link": "https://www.dawn.com/news/2050786/iranian-supreme-leader-mojtaba-khamenei-rejects-calls-to-act-as-top-shia-authority",
-      "description": "ranian Supreme Leader Ayatollah Mojtaba Khamenei on Saturday rejected calls by some clerics to act as a “marja” or top Shia Muslim authority, Iranian state media reported. “While grateful … I do not consider it appropriate to raise the issue while several elderly and highly respe...",
-      "date": "Sat, 12 Dec 2026",
-      "source": "Dawn",
+      "title": "Iran's IRGC says it targeted U.S. drone communication centre in Kuwait",
+      "link": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+      "description": "In late November, two Italians were killed in ‌a drone attack in Kuwait that both Italy and Kuwait blamed on Iran, although Tehran denied any involvement.",
+      "date": "Mon, 14 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+      "link": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
+      "description": "Eisenkot, who ousted longest-serving PM Benjamin Netanyahu, leads the 38th Israeli government. Liran Avisar Ben Horin is slated to become Israel’s first female finance minister",
+      "date": "Mon, 14 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "New Israel FM vows to end ‘settler terrorism’, says Palestinian state unlikely in coming years",
+      "link": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
+      "description": "He added that Israel would continue fighting Hamas, Hezbollah and Iran but should ultimately seek peaceful relations with its neighbours, including Lebanon, Syria and the Palestinians",
+      "date": "Sun, 13 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+      "link": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece",
+      "description": "The Revolutionary Guards navy said the incidents occurred despite U.S. military aircraft escorting some of the vessels, a claim Reuters could not independently verify",
+      "date": "Sun, 13 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -193,80 +233,40 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iran supreme leader declines leading religious rank",
-      "link": "https://www.thehindu.com/news/international/iran-supreme-leader-declines-leading-religious-rank/article71808813.ece",
-      "description": "In Shia Islam a Marja is a senior religious scholar who serves as a source of authority and guidance for ordinary believers",
-      "date": "Sat, 12 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Yemen's Houthis say 55 killed in prison strike",
-      "link": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
-      "description": "Al-Masirah TV had released footage of the attack in Saada, the birthplace of the group, showing a small, concrete building that had partly collapsed into rubble and twisted metal",
-      "date": "Sat, 12 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
-      "link": "https://www.thehindu.com/news/international/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-at-riyadh/article71807154.ece",
-      "description": "Houthi leader Abdul Malik al-Houthi said 2,472 missiles and drones had been launched at Saudi Arabia, vowing to fight \"escalation with escalation\" and retaliate \"airport for airport, port for port\" against Saudi strikes.",
-      "date": "Sat, 12 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Why is a U.S. government shutdown looming on December 12?",
-      "link": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
-      "description": "Democrats and Republicans remain divided over spending linked to President Donald Trump’s war with Iran raising the possibility of an eminent U.S. government shutdown",
-      "date": "Sat, 12 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Libya supports mediatory efforts to end US-Iran conflict",
-      "link": "https://tass.com/world/2234301",
-      "description": "Chairman of the Libyan Presidential Council Mohammad al-Menfi met with visiting Iranian Foreign Minister Abbas Araghchi",
-      "date": "Sun, 13 Dec 2026",
+      "title": "IRGC reports strike on communications center at US base in Kuwait",
+      "link": "https://tass.com/world/2234401",
+      "description": "According to the IRGC, the center was used to control drones that \"supported oil smuggling\"",
+      "date": "Mon, 14 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
       "bias": "Very High"
     },
     {
-      "title": "Israel’s new PM rejects US-approved plan for new strikes against Iran — TV",
-      "link": "https://tass.com/world/2234297",
-      "description": "Apart from that, according to Channel 14, Israel’s new defense minister, Avigdor Liberman, and his predecessor, Israel Katz, argued about the need for a new operation against Iran",
-      "date": "Sun, 13 Dec 2026",
+      "title": "US to tell Houthis that strikes on Saudi Arabia are unacceptable — Trump",
+      "link": "https://tass.com/world/2234369",
+      "description": "Speaking about the Houthis, the official separately noted that he \"got along with them\"",
+      "date": "Mon, 14 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
       "bias": "Very High"
     },
     {
-      "title": "Israel intends to seek peace with Lebanon, Syria, Palestinians — new top diplomat",
-      "link": "https://tass.com/world/2234279",
-      "description": "But it will continue fighting against Hamas, Hezbollah, and Iran, Israel’s new Foreign Minister Yair Lapid said",
-      "date": "Sun, 13 Dec 2026",
+      "title": "Democrats’ actions could lead to US defeat in conflict with Iran — Trump",
+      "link": "https://tass.com/world/2234365",
+      "description": "According to the US president, possible attempts by the opposition Democratic Party to restrict military funding are \"the only way we can lose the war\"",
+      "date": "Mon, 14 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
       "bias": "Very High"
     },
     {
-      "title": "Three tankers under US air cover hit mines in Strait of Hormuz — IRGC",
-      "link": "https://tass.com/world/2234233",
-      "description": "According to the IRGC, one tanker struck a mine in the eastern part of the strait and the other two north of Al Ghanam Island",
-      "date": "Sun, 13 Dec 2026",
+      "title": "Trump suggests US could intensify military operations against Iran",
+      "link": "https://tass.com/world/2234363",
+      "description": "According to the official, the US could go on the offensive \"and just finish it all off\"",
+      "date": "Mon, 14 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
