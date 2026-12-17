@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 20:04 UTC",
-  "total": 13,
+  "updated": "2026-12-17 01:38 UTC",
+  "total": 20,
   "stories": [
     {
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
@@ -43,9 +43,49 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-      "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-      "description": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+      "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+      "link": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+      "description": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwar...",
+      "date": "Wed, 16 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "description": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+      "date": "Thu, 17 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "description": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+      "date": "Thu, 17 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "description": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+      "date": "Wed, 16 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "description": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
       "date": "Wed, 16 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -113,6 +153,16 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+      "link": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+      "description": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
+      "date": "Wed, 16 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Yemen’s Houthis say Saudi strike kills 15, mostly children",
       "link": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strike-kills-15-mostly-children/article71824193.ece",
       "description": "The Iran-backed Houthis and Saudi Arabia, which supports Yemen’s government, have been exchanging increasingly frequent strikes since a four-year truce collapsed in July",
@@ -123,14 +173,34 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iran claims drone attack on air base in Kuwait used by U.S. forces",
-      "link": "https://www.thehindu.com/news/international/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces/article71816476.ece",
-      "description": "Iran's paramilitary Revolutionary Guard said it targeted a “radio command-and-control center for American drones supporting oil smuggling” at the Ali Al Salem Air Base in Kuwait",
-      "date": "Tue, 15 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "EU confirms postponing approval of additional funding program for Kiev to January",
+      "link": "https://tass.com/world/2236561",
+      "description": "European Council President Antonio Costa said that the 22nd package of the EU anti-Russian sanctions will be adopted by the end of this year and promised to continue to increase pressure on Russia",
+      "date": "Thu, 17 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "Houthis attack power plant in southwestern Saudi Arabia — Energy Ministry",
+      "link": "https://tass.com/world/2236555",
+      "description": "According to the ministry’s statement, no one was hurt in the incident",
+      "date": "Wed, 16 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "IRGC reports explosions, fires aboard four tankers in Strait of Hormuz",
+      "link": "https://tass.com/world/2236525",
+      "description": "According to the IRGC, two of the vessels were supertankers attempting to transport oil out of the region under US military protection",
+      "date": "Wed, 16 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     }
   ]
 }
