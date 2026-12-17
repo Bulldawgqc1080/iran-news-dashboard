@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 19:27 UTC",
-  "total": 15,
+  "updated": "2026-12-17 23:14 UTC",
+  "total": 16,
   "stories": [
     {
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
@@ -23,6 +23,36 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+      "link": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
+      "description": "US President Donald Trump on Thursday floated Vice President JD Vance and Secretary of State Marco Rubio as a potential Republican ticket for 2028, praising the pair as a formidable combination while declining to say which man should lead the race to succeed him.",
+      "date": "Thu, 17 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iranian FM visits western Africa to build trade and security relations",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+      "description": "Sahel region countries are changing their alliances with Western powers.",
+      "date": "Thu, 17 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran attacks most tankers in single day since start of war",
+      "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+      "description": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+      "date": "Thu, 17 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
       "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
       "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
       "description": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
@@ -36,46 +66,6 @@
       "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
       "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-      "date": "Thu, 17 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-      "description": "Iran&#039;s &#039;new phase&#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-      "date": "Thu, 17 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "US Air Force officer first to be discharged for opposing Iran war",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-      "description": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
-      "date": "Thu, 17 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Kataib Hezbollah fighters leave central Iraq after order",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-      "description": "Kataib Hezbollah fighters leave central Iraq after order",
-      "date": "Thu, 17 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "description": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
       "date": "Thu, 17 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -151,6 +141,26 @@
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
+    },
+    {
+      "title": "EU violates third countries’ sovereignty in 22nd sanctions package — Russian mission",
+      "link": "https://tass.com/politics/2237435",
+      "description": "The Permanent Mission to the EU stressed that Russia would not leave the restrictions without a proper response",
+      "date": "Thu, 17 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "Iranian diplomat urges US service members to refuse to take part in war against Tehran",
+      "link": "https://tass.com/world/2237419",
+      "description": "Esmaeil Baghaei expressed respect for Alejandro Muniz, \"who resigned from the military as a conscientious objector to the unlawful US war against Iran\"",
+      "date": "Thu, 17 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     }
   ]
 }
