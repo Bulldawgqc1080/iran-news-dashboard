@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20 18:02 UTC",
-  "total": 25,
+  "updated": "2026-12-20 21:59 UTC",
+  "total": 27,
   "stories": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -53,6 +53,16 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "link": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+      "description": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-spo...",
+      "date": "Sun, 20 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
       "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
       "description": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
@@ -83,9 +93,9 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-      "description": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be &#039;politically costly&#039; at home.",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "description": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
       "date": "Sun, 20 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -93,9 +103,29 @@
       "bias": "Medium"
     },
     {
-      "title": "Explosion near Tehran kills two in suspected assassination",
-      "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-      "description": "Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "description": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "date": "Sun, 20 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "description": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "date": "Sun, 20 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+      "description": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be &#039;politically costly&#039; at home.",
       "date": "Sun, 20 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -203,14 +233,24 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Turkiye wants to dispose of Russian S-400s, says Defence Minister",
-      "link": "https://www.thehindu.com/news/international/turkiye-wants-to-dispose-of-russian-s-400s-says-defence-minister/article71834002.ece",
-      "description": "Türkiye’s S-400 buy led to its 2019 removal from the U.S. F-35 program and 2020 sanctions, Washington saying the system risked U.S.-made aircraft",
-      "date": "Sat, 19 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Azerbaijani, Iranian presidents call for soonest opening of bridge on shared border",
+      "link": "https://tass.com/world/2238549",
+      "description": "Ilham Aliyev and Masoud Pezeshkian also discussed bilateral relations, regional security and cooperation and exchanged views on upcoming contacts",
+      "date": "Sun, 20 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "Houthis say they struck East-West pipeline in Saudi Arabia",
+      "link": "https://tass.com/world/2238541",
+      "description": "Apart from that, in his words, the Houthis attacked the GASCO company’s infrastructure and the ports of Jedda and Jizan",
+      "date": "Sun, 20 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
       "title": "Two oil tankers strike mines in Strait of Hormuz — IRGC",
@@ -226,26 +266,6 @@
       "title": "One killed, three wounded in clashes after Hezbollah rally in Beirut",
       "link": "https://tass.com/world/2238509",
       "description": "Prime Minister Nawaf Salam had previously demanded that security forces immediately put an end to the clashes and arrest those responsible. He warned those responsible of severe punishment",
-      "date": "Sun, 20 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Tasnim: iranian high-tech specialist killed in car blast near Tehran",
-      "link": "https://tass.com/world/2238495",
-      "description": "The incident was a deliberate attack targeting this man, whose name and the area of activities were not disclosed, the agency reported",
-      "date": "Sun, 20 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Hezbollah leader demand Lebanese authorities expel US ambassador",
-      "link": "https://tass.com/world/2238491",
-      "description": "Michel Issa is inciting civil strife and seeking to provoke a conflict between the army and the people, Sheikh Naim Qassem said",
       "date": "Sun, 20 Dec 2026",
       "source": "TASS",
       "region": "ru",
