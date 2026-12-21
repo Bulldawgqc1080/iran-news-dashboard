@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-21 06:40 UTC",
-  "total": 33,
+  "updated": "2026-12-21 16:25 UTC",
+  "total": 29,
   "stories": [
+    {
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "description": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "date": "Mon, 21 Dec 2026",
+      "source": "NPR News",
+      "region": "us",
+      "color": "#3a86ff",
+      "bias": "Low"
+    },
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
       "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
@@ -53,9 +63,9 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-      "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "description": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel m...",
+      "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+      "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+      "description": "",
       "date": "Mon, 21 Dec 2026",
       "source": "France 24",
       "region": "eu",
@@ -63,49 +73,39 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-      "link": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-      "description": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-spo...",
-      "date": "Sun, 20 Dec 2026",
+      "title": "Iranian teen becomes symbol of defiance after pitch invasion",
+      "link": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
+      "description": "A 13-year-old Iranian girl has been hailed as a symbol of women's rights after running onto a football pitch to hug her favourite player. Arefeh Azimi stormed onto the pitch without wearing a headscarf during Friday's match between Tehran-based Esteghlal and Fajr Sepasi, from the...",
+      "date": "Mon, 21 Dec 2026",
       "source": "France 24",
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
     },
     {
-      "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-      "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-      "description": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
-      "date": "Sun, 20 Dec 2026",
+      "title": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
+      "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+      "description": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion that killed more than 220 people, injured more than 6,500 and disfigured swathes of the capital. The judge in charge...",
+      "date": "Mon, 21 Dec 2026",
       "source": "France 24",
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
     },
     {
-      "title": "Hezbollah supporters set for show of force in major Beirut rally",
-      "link": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
-      "description": "Paul Hefel-James is live from Beirut.",
-      "date": "Sun, 20 Dec 2026",
+      "title": "Emmanuel Macron to visit soldiers in Lebanon",
+      "link": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+      "description": "French President Emmanuel Macron is due to arrive in Lebanon to visit French peacekeepers, around 700 of whom are serving with the UN peacekeeping force. His visit comes after a weekend in which Hezbollah supporters staged their largest rally in weeks in the capital, Beirut, wher...",
+      "date": "Mon, 21 Dec 2026",
       "source": "France 24",
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
     },
     {
-      "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-      "link": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-      "description": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East.",
-      "date": "Sun, 20 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Israel suspected in Iranian scientist assassination",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-      "description": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "description": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
       "date": "Mon, 21 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -113,9 +113,9 @@
       "bias": "Medium"
     },
     {
-      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-      "description": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "description": "President&#039;s visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
       "date": "Mon, 21 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -123,9 +123,9 @@
       "bias": "Medium"
     },
     {
-      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "description": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+      "link": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+      "description": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
       "date": "Mon, 21 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -133,54 +133,14 @@
       "bias": "Medium"
     },
     {
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "description": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
+      "link": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+      "description": "Bangladesh has expanded the policing powers of army officers serving in its border force, as authorities tighten security after deadly clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from India. The move comes after clashes on Satu...",
       "date": "Mon, 21 Dec 2026",
-      "source": "Al Jazeera",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-      "description": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "What will the end of the UN mission in Lebanon mean?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-      "description": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "description": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-      "description": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
       "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
@@ -233,11 +193,11 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
-      "link": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
-      "description": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence. Israeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Tel Aviv, whe...",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Dawn",
+      "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
+      "link": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
+      "description": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official",
+      "date": "Mon, 21 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -293,9 +253,9 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Poll reveals over half of Japan’s residents support increasing defense spending",
-      "link": "https://tass.com/world/2238579",
-      "description": "About half of the respondents in a Nikkei poll supported raising the corporate tax rate to partially fund the spending",
+      "title": "Democrats block US defense budget draft and drag out conflict with Iran — Trump",
+      "link": "https://tass.com/world/2238927",
+      "description": "The US president said that Iran will never have a nuclear weapon",
       "date": "Mon, 21 Dec 2026",
       "source": "TASS",
       "region": "ru",
@@ -303,9 +263,9 @@
       "bias": "Very High"
     },
     {
-      "title": "Dry cargo ship catches fire after being shelled in Strait of Hormuz — UKMTO",
-      "link": "https://tass.com/world/2238569",
-      "description": "There is no information on casualties. The name of the vessel and its port of registry have not been specified",
+      "title": "Iran, Russia could join hands to ensure security in Persian Gulf — ambassador",
+      "link": "https://tass.com/world/2238913",
+      "description": "The parties are in constant contact regarding this matter, Kazem Jalali noted",
       "date": "Mon, 21 Dec 2026",
       "source": "TASS",
       "region": "ru",
@@ -313,20 +273,20 @@
       "bias": "Very High"
     },
     {
-      "title": "Houthis attack pier in port of Saudi city of Jazan",
-      "link": "https://tass.com/world/2238565",
-      "description": "Riyadh-led Arab coalition Spokesman Turki al-Maliki emphasized that the military will respond decisively to any rebel attacks on civilians and civilian infrastructure",
-      "date": "Sun, 20 Dec 2026",
+      "title": "Kremlin spokesman comments on possibility of ceasefire extension, EU sanctions",
+      "link": "https://tass.com/politics/2238867",
+      "description": "Russia hopes that trilateral talks on Ukraine will continue after the New Year holidays, Dmitry Peskov said",
+      "date": "Mon, 21 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
       "bias": "Very High"
     },
     {
-      "title": "Lebanese PM proposes referendum on disarming Hezbollah",
-      "link": "https://tass.com/world/2238563",
-      "description": "Nawaf Salam expressed skepticism regarding claims by the leadership of the group that half of the country’s population supports its fighters retaining their weapons",
-      "date": "Sun, 20 Dec 2026",
+      "title": "Iranian ambassador reports over 80,000 Palestinian deaths in Gaza Strip",
+      "link": "https://tass.com/world/2238861",
+      "description": "Kazem Jalali criticized the US for continuing to supply weapons to Israel despite the severe humanitarian crisis in the Palestinian enclave",
+      "date": "Mon, 21 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
