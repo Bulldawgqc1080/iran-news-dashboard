@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21 00:56 UTC",
-  "total": 29,
+  "updated": "2026-12-21 06:40 UTC",
+  "total": 33,
   "stories": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -16,7 +16,7 @@
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "date": "Sun, 20 Dec 2026",
+      "date": "Mon, 21 Dec 2026",
       "source": "BBC",
       "region": "eu",
       "color": "#06d6a0",
@@ -48,6 +48,16 @@
       "description": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
       "date": "Wed, 16 Dec 2026",
       "source": "BBC",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+      "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "description": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel m...",
+      "date": "Mon, 21 Dec 2026",
+      "source": "France 24",
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
@@ -91,6 +101,36 @@
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
+    },
+    {
+      "title": "Israel suspected in Iranian scientist assassination",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "description": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "date": "Mon, 21 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "description": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "date": "Mon, 21 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "description": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "date": "Mon, 21 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
     },
     {
       "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
@@ -143,19 +183,39 @@
       "bias": "Medium"
     },
     {
-      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
-      "link": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
-      "description": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn ...",
-      "date": "Sun, 20 Dec 2026",
+      "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
+      "link": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests",
+      "description": "JERUSALEM: Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence. Israeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Te...",
+      "date": "Mon, 21 Dec 2026",
       "source": "Dawn",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
     },
     {
-      "title": "PM Shehbaz to embark on 2-day Oman visit on Monday",
-      "link": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
-      "description": "Prime Minister Shehbaz Sharif will undertake a two-day official visit to Oman from Dec 21, the Foreign Office (FO) said on Sunday. In a statement, the FO said the premier would visit the Middle Eastern country at the invitation of Sultan of Oman Haitham bin Tariq and hold meeting...",
+      "title": "Two killed after Hezbollah stages largest anti-govt rally yet in Beirut",
+      "link": "https://www.dawn.com/news/2052688/two-killed-after-hezbollah-stages-largest-anti-govt-rally-yet-in-beirut",
+      "description": "BEIRUT: Two people were killed and several others woun­ded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by resistance group Hezbollah began bre­a­­king up, security officials said. The deadly incident has driven ...",
+      "date": "Mon, 21 Dec 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "US believes Russia was behind Serbia explosives factory blast",
+      "link": "https://www.dawn.com/news/2052702/us-believes-russia-was-behind-serbia-explosives-factory-blast",
+      "description": "BELGRADE: US intelligence believes Russia’s military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation. The Dec 12 blast at the Prva Iskra factory de...",
+      "date": "Mon, 21 Dec 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+      "link": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+      "description": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share further details. Dawn ...",
       "date": "Sun, 20 Dec 2026",
       "source": "Dawn",
       "region": "me",
@@ -183,21 +243,11 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
-      "link": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
-      "description": "Israeli Prime Minister Gadi Eisenkot held his first phone call with United Arab Emirates (UAE) President Sheikh Mohamed bin Zayed on Saturday evening, his office said. The UAE, which has historically been hostile towards Israel, normalised relations in 2020 as part of the so-call...",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Dawn",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
-      "link": "https://www.dawn.com/news/2052548/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
-      "description": "Iranian judicial authorities have banned the release and distribution of the latest instalment of Grand Theft Auto, GTA VI, over content including violence and nudity, the country’s gaming regulator said. “Given the nature of this work’s content and the reviews conducted, the Com...",
-      "date": "Sun, 20 Dec 2026",
-      "source": "Dawn",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "link": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
+      "description": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
+      "date": "Mon, 21 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -243,14 +293,14 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
-      "link": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
-      "description": "The ‌group ⁠attacked two refineries and two power stations ⁠in Riyadh and Jazan, and a gas facility in the Eastern Province, Houthi spokesperson Yahya Saree posted on Telegram",
-      "date": "Sat, 19 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Poll reveals over half of Japan’s residents support increasing defense spending",
+      "link": "https://tass.com/world/2238579",
+      "description": "About half of the respondents in a Nikkei poll supported raising the corporate tax rate to partially fund the spending",
+      "date": "Mon, 21 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
       "title": "Dry cargo ship catches fire after being shelled in Strait of Hormuz — UKMTO",
@@ -276,16 +326,6 @@
       "title": "Lebanese PM proposes referendum on disarming Hezbollah",
       "link": "https://tass.com/world/2238563",
       "description": "Nawaf Salam expressed skepticism regarding claims by the leadership of the group that half of the country’s population supports its fighters retaining their weapons",
-      "date": "Sun, 20 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Azerbaijani, Iranian presidents call for soonest opening of bridge on shared border",
-      "link": "https://tass.com/world/2238549",
-      "description": "Ilham Aliyev and Masoud Pezeshkian also discussed bilateral relations, regional security and cooperation and exchanged views on upcoming contacts",
       "date": "Sun, 20 Dec 2026",
       "source": "TASS",
       "region": "ru",
