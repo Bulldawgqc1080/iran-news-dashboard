@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-21 16:25 UTC",
+  "updated": "2026-12-21 23:20 UTC",
   "total": 5,
   "events": [
     {
       "date": "2026-12-21",
       "dateDisplay": "Dec 21, 2026",
-      "title": "\ud83d\udd34 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-      "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
       "sources": [
-        "France 24"
+        "France 24",
+        "BBC"
       ],
-      "sourceCount": 1,
-      "type": "framing"
+      "sourceCount": 2,
+      "type": "govt"
     },
     {
       "date": "2026-12-20",
@@ -19,8 +20,8 @@
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
       "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
       "sources": [
-        "BBC",
-        "NPR News"
+        "NPR News",
+        "BBC"
       ],
       "sourceCount": 2,
       "type": "govt"
