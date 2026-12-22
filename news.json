@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 12:16 UTC",
-  "total": 34,
+  "updated": "2026-12-22 19:44 UTC",
+  "total": 36,
   "stories": [
     {
       "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
@@ -33,9 +33,29 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "date": "Tue, 22 Dec 2026",
+      "source": "BBC",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
       "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
       "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "date": "Tue, 22 Dec 2026",
+      "source": "BBC",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
       "date": "Tue, 22 Dec 2026",
       "source": "BBC",
       "region": "eu",
@@ -103,6 +123,36 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Lebanon: French president has vowed to support government",
+      "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+      "description": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission ...",
+      "date": "Tue, 22 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Macron pledges support for Lebanese reconstruction",
+      "link": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
+      "description": "🇱🇧 🇫🇷 #French President Emmanuel #Macron affirmed his support for Lebanese sovereignty and reconstruction on Tuesday. It came as he wrapped up a two-day trip to #Lebanon that included a visit to French peacekeepers serving with #UNIFIL, whose mandate is set to expire in 2027.",
+      "date": "Tue, 22 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Knesset to probe claims of Iran strike",
+      "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+      "description": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was sworn in. The move comes just a day after Netanyahu claimed th...",
+      "date": "Tue, 22 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Gadi Eisenkot to meet with Trump in Florida",
       "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
       "description": "Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday in a bid to strengthen ties with Israel's closest ally. But he faces a major challenge: Israel's international reputation ...",
@@ -123,69 +173,69 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Emmanuel Macron visits French troops in Lebanon",
-      "link": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-      "description": "French President Emmanuel Macron has proposed a new multinational mission for Lebanon during his visit to the country, where he met French peacekeepers serving with UNIFIL. France is among the countries contributing to the UN force, which is due to withdraw by the end of next yea...",
+      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+      "description": "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
       "date": "Tue, 22 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "France’s Macron proposes new multinational force in Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+      "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+      "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+      "description": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+      "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+      "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+      "description": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+      "link": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+      "description": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed val...",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
       "bias": "Low-Med"
     },
     {
-      "title": "Live: Macron to meet with Lebanese president in Beirut",
-      "link": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
-      "description": "French President Emmanuel Macron is expected in Beirut on Tuesday to prepare for the post-UNIFIL era and offer his support to President Joseph Aoun, who is under pressure from Hezbollah, which refuses to be disarmed. This comes after a highly symbolic visit to French peacekeepers...",
-      "date": "Tue, 22 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-      "description": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
-      "date": "Tue, 22 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-      "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-      "description": "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-      "date": "Tue, 22 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-      "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-      "description": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
-      "date": "Tue, 22 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-      "description": "Iran&#039;s Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-      "date": "Tue, 22 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-      "link": "https://www.dawn.com/news/2053010/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
-      "description": "US President Donald Trump will host Israel’s new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate on Tuesday for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon. Eisenkot, who took ...",
+      "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+      "link": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+      "description": "Israel’s new prime minister, Gadi Eisenkot, on Tuesday opened a quick visit to the United States in hopes of reversing dwindling support and earning the friendship of President Donald Trump, a close partner of his divisive predecessor. Eisenkot, who took office this month after o...",
       "date": "Tue, 22 Dec 2026",
       "source": "Dawn",
       "region": "me",
@@ -233,11 +283,21 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Judge issues indictment over 2020 Beirut port blast",
-      "link": "https://www.dawn.com/news/2052948/judge-issues-indictment-over-2020-beirut-port-blast",
-      "description": "BEIRUT: A Lebanese judge on Monday issued the indictment over the devastating 2020 Beirut port blast, Lebanese media reported. The indictment, which was not immediately available to the public, was expected to outline formal charges against dozens of former officials including Le...",
+      "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+      "link": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+      "description": "The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad",
       "date": "Tue, 22 Dec 2026",
-      "source": "Dawn",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "U.S. approves possible defence package sale to Saudi Arabia",
+      "link": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
+      "description": "The move comes as tensions with Iran rise, and the Arabian Peninsula sees a surge in fighting between the kingdom of Crown Prince Mohammed bin Salman and Iran-allied Houthis, who control vast swaths of Yemen",
+      "date": "Tue, 22 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -273,39 +333,9 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "link": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
-      "description": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
-      "date": "Mon, 21 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
-      "link": "https://www.thehindu.com/news/international/french-fm-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion/article71839314.ece",
-      "description": "Israel's new government led by Prime Minister Gadi Eisenkot has been trying to rebuild its foreign relations since coming to office this month",
-      "date": "Sun, 20 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
-      "link": "https://www.thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
-      "description": "The ‌officials said ​the incident took place ⁠near a Sunni-majority neighbourhood",
-      "date": "Sun, 20 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Russian Skating Union holds talks with ISU over EU sanctions — sports official",
-      "link": "https://tass.com/sports/2239311",
-      "description": "Earlier, Norway and the Netherlands refused to issue entry visas to Russian speed skaters seeking to participate in the World Cup stages in Heerenveen and Stavanger",
+      "title": "Easing tensions around Iran to help open Russia-Pakistan rail link",
+      "link": "https://tass.com/politics/2239649",
+      "description": "During the Pakistani prime minister’s recent visit to the Russian Federation, we devoted considerable attention to finally establishing rail links between our countries - through the territory of the Islamic Republic of Iran, through Afghanistan, through Kazakhstan, and through A...",
       "date": "Tue, 22 Dec 2026",
       "source": "TASS",
       "region": "ru",
@@ -313,9 +343,9 @@
       "bias": "Very High"
     },
     {
-      "title": "Switzerland adds 125 more companies to Russia-related sanctions lists",
-      "link": "https://tass.com/economy/2239255",
-      "description": "The sanctions list includes oil refiner Slavyansk Eco, oil products trader Omega Energy, and the St. Petersburg Oil Terminal, as well as companies involved in the maritime transportation of Russian oil, such as Legacy Marine",
+      "title": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+      "link": "https://tass.com/world/2239643",
+      "description": "In particular, Pete Hegseth will need to address the number of US military casualties",
       "date": "Tue, 22 Dec 2026",
       "source": "TASS",
       "region": "ru",
@@ -323,19 +353,9 @@
       "bias": "Very High"
     },
     {
-      "title": "Tehran blames US for killing of three Iranians in car attack in Iraq",
-      "link": "https://tass.com/world/2239197",
-      "description": "The Iranian Foreign Ministry emphasized that Tehran regarded the incident as a blatant violation of Iraq’s national sovereignty",
-      "date": "Tue, 22 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Tehran pledges retaliation after citizens killed in explosions in Iran, Iraq",
-      "link": "https://tass.com/world/2239185",
-      "description": "Iranian Supreme National Security Council Secretary Mohsen Rezaei did not indicate who he believed was behind the attacks",
+      "title": "Renewed strikes on Iran could prompt Tehran to withdraw from NPT — expert",
+      "link": "https://tass.com/world/2239455",
+      "description": "Lana Ravandi-Fadai believes that Tehran currently views the prospect of quitting the treaty primarily as a means of exerting political and diplomatic pressure, but the renewed strikes could fundamentally change the situation",
       "date": "Tue, 22 Dec 2026",
       "source": "TASS",
       "region": "ru",
