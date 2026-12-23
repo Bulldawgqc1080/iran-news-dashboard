@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-23 00:01 UTC",
-  "total": 6,
+  "updated": "2026-12-23 06:43 UTC",
+  "total": 7,
   "events": [
+    {
+      "date": "2026-12-23",
+      "dateDisplay": "Dec 23, 2026",
+      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "sources": [
+        "France 24",
+        "NPR News",
+        "Al Jazeera"
+      ],
+      "sourceCount": 3,
+      "type": "fact"
+    },
     {
       "date": "2026-12-22",
       "dateDisplay": "Dec 22, 2026",
@@ -27,14 +40,13 @@
     {
       "date": "2026-12-20",
       "dateDisplay": "Dec 20, 2026",
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "sources": [
-        "BBC",
-        "NPR News"
+        "BBC"
       ],
-      "sourceCount": 2,
-      "type": "govt"
+      "sourceCount": 1,
+      "type": "framing"
     },
     {
       "date": "2026-12-16",
