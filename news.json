@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 00:59 UTC",
+  "updated": "2026-12-24 07:05 UTC",
   "total": 33,
   "stories": [
     {
@@ -17,16 +17,6 @@
       "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
       "description": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
       "date": "Wed, 23 Dec 2026",
-      "source": "NPR News",
-      "region": "us",
-      "color": "#3a86ff",
-      "bias": "Low"
-    },
-    {
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "description": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-      "date": "Mon, 21 Dec 2026",
       "source": "NPR News",
       "region": "us",
       "color": "#3a86ff",
@@ -133,9 +123,39 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "title": "US President: \"No immediate plan\" for more stikres on Iran",
+      "link": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+      "description": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further acti...",
+      "date": "Wed, 23 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Trump and Eisenkot meet at Mar-a-Lago",
+      "link": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+      "description": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. Hig...",
+      "date": "Wed, 23 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "description": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+      "date": "Thu, 24 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "description": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "description": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
       "date": "Thu, 24 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -153,84 +173,64 @@
       "bias": "Medium"
     },
     {
-      "title": "Is Iran’s influence in the Middle East waning?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-      "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
-      "date": "Wed, 23 Dec 2026",
-      "source": "Al Jazeera",
+      "title": "Hezbollah blocks Beirut roads for hours",
+      "link": "https://www.dawn.com/news/2053409/hezbollah-blocks-beirut-roads-for-hours",
+      "description": "BEIRUT: Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping up their protests against the government’s bid to disarm the Iran-backed militant movement. The roadblocks were among the most extensive since the protests began three weeks ago, with passeng...",
+      "date": "Thu, 24 Dec 2026",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+      "title": "Pakistan strikes terrorist camps, hideouts in Afghanistan's Paktika",
+      "link": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika",
+      "description": "Information Minister Attaullah Tarar said on Wednesday that Pakistan targeted terrorist camps and hideouts in Afghanistan’s Paktika province. “In continuation of operation Ghazab-lil Haq and Pakistan’s resolve to eliminate khwarij, their networks and supporters, well-planned and ...",
       "date": "Wed, 23 Dec 2026",
-      "source": "Al Jazeera",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
-      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality",
-      "link": "https://www.arabnews.com/middle-east/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality-3017587",
-      "description": "The Iranian consul in Basra has confirmed that the four individuals killed in a recent Iraq drone attack were Iranian nationals, asserting they were targeted due to their nationality. The attack, described as a violation of international law, involved a drone striking a vehicle i...",
+      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria after first meeting with Eisenkot",
+      "link": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+      "description": "US President Donald Trump said on Tuesday he would back Israeli military action against Hamas in Gaza if the Palestinian group refused to disarm and that he expected Israel to return territory to Syria, after his first face-to-face meeting with Israel’s new prime minister, Gadi E...",
       "date": "Wed, 23 Dec 2026",
-      "source": "Arab News",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "High"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
-      "title": "Saudi deputy FM highlights OPEC+ collaboration at Moscow conference",
-      "link": "https://www.arabnews.com/saudi-arabia/saudi-deputy-fm-highlights-opec-collaboration-at-moscow-conference-3017584",
-      "description": "During the seventh ministerial session of the Russian-Arab Cooperation Forum in Moscow, Saudi Arabia's Deputy Foreign Minister Waleed Al-Khuraiji emphasized the importance of Saudi-Russian collaboration in OPEC+ for stable oil markets. He reiterated Saudi Arabia's commitment to p...",
+      "title": "Iran blames US, vows ‘revenge’ over killings in Iraq",
+      "link": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
+      "description": "• Three Iranians and Kataeb Hezbollah fighter die in southern Iraq drone strike • Kuwait reports missile and drone threats as Guards claim attack on US defence system • Unidentified projectile hits LNG vessel near Strait of Hormuz, triggering fire onboard TEHRAN: Iran on Tuesday ...",
       "date": "Wed, 23 Dec 2026",
-      "source": "Arab News",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "High"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
-      "title": "2026 Year in Review: How Khamenei’s assassination ushered in a new era of uncertainty for Iran",
-      "link": "https://www.arabnews.com/middle-east/2026-year-in-review-how-khameneis-assassination-ushered-in-a-new-era-of-uncertainty-for-iran-3017513",
-      "description": "On Feb. 28, 2026, Israeli strikes on Tehran killed Iran’s supreme leader, Ayatollah Ali Khamenei, signaling the start of a conflict that 10 months later remains unresolved. Over the years, Israel has carried out numerous assassinations, including those of senior Iranian military ...",
-      "date": "Wed, 23 Dec 2026",
-      "source": "Arab News",
+      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+      "link": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+      "description": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed val...",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "High"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
-      "title": "Saudi air defenses intercept Houthi drones launched toward Riyadh",
-      "link": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-launched-toward-riyadh-3017507",
-      "description": "RIYADH: Saudi Arabia's air defenses intercepted and destroyed five drones on Wednesday launched by the Houthi militia in Yemen toward the Riyadh region. The Coalition to Restore Legitimacy in Yemen announced shortly before 11pm local time that four drones were shot down after the...",
-      "date": "Wed, 23 Dec 2026",
-      "source": "Arab News",
+      "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+      "link": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+      "description": "Israel’s new prime minister, Gadi Eisenkot, on Tuesday opened a quick visit to the United States in hopes of reversing dwindling support and earning the friendship of President Donald Trump, a close partner of his divisive predecessor. Eisenkot, who took office this month after o...",
+      "date": "Tue, 22 Dec 2026",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "High"
-    },
-    {
-      "title": "Taiz hospitals days from running out of fuel, medicine, officials warn, as Houthi siege tightens",
-      "link": "https://www.arabnews.com/middle-east/taiz-hospitals-days-from-running-out-of-fuel-medicine-officials-warn-as-houthi-siege-tightens-3017575",
-      "description": "NEW YORK: Hospitals in the besieged Yemeni city of Taiz could run out of fuel and essential medicines within days, local officials have warned, as the Houthis block supplies and civilian casualties mount. “It could be a matter of days or a week,” Dr. Ilan Abdulhaq, the deputy gov...",
-      "date": "Wed, 23 Dec 2026",
-      "source": "Arab News",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "High"
-    },
-    {
-      "title": "Yemeni forces launch 913 operations against Houthis, neutralizing 649 targets",
-      "link": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569",
-      "description": "Yemeni armed forces conducted 913 operations against Houthi targets, including 80 airstrikes and 733 artillery strikes, resulting in the neutralization of 649 Houthi commanders and fighters and the destruction of significant military equipment. During operations in Taiz, Yemeni f...",
-      "date": "Wed, 23 Dec 2026",
-      "source": "Arab News",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "High"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
       "title": "Two oil tankers attacked off Iraq's Basra port",
