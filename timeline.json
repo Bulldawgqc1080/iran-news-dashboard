@@ -1,17 +1,29 @@
 {
-  "updated": "2026-12-24 20:55 UTC",
-  "total": 8,
+  "updated": "2026-12-25 00:57 UTC",
+  "total": 9,
   "events": [
+    {
+      "date": "2026-12-25",
+      "dateDisplay": "Dec 25, 2026",
+      "title": "Iran war live: US says Iran \u2018lying\u2019 about tankers hitting mines in Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "sourceCount": 1,
+      "type": "framing"
+    },
     {
       "date": "2026-12-24",
       "dateDisplay": "Dec 24, 2026",
       "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
       "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
       "sources": [
-        "France 24"
+        "France 24",
+        "Al Jazeera"
       ],
-      "sourceCount": 1,
-      "type": "framing"
+      "sourceCount": 2,
+      "type": "govt"
     },
     {
       "date": "2026-12-23",
