@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 18:31 UTC",
-  "total": 32,
+  "updated": "2026-12-26 22:31 UTC",
+  "total": 34,
   "stories": [
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -23,10 +23,20 @@
       "bias": "Low"
     },
     {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "date": "Wed, 23 Dec 2026",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "BBC",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "date": "Sat, 26 Dec 2026",
       "source": "BBC",
       "region": "eu",
       "color": "#06d6a0",
@@ -93,16 +103,6 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "date": "Mon, 21 Dec 2026",
-      "source": "BBC",
-      "region": "eu",
-      "color": "#06d6a0",
-      "bias": "Low-Med"
-    },
-    {
       "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
       "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
       "description": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
@@ -123,6 +123,16 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "description": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests ...",
+      "date": "Sat, 26 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Ex PM Hasina to return to Bangladesh on Monday",
       "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
       "description": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangla...",
@@ -131,6 +141,26 @@
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
+    },
+    {
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "description": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
     },
     {
       "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
@@ -146,16 +176,6 @@
       "title": "Hezbollah supporters block Beirut airport road as protests resume",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
       "description": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
       "date": "Sat, 26 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -223,6 +243,26 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Israeli military says it struck senior Hezbollah member",
+      "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+      "description": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "World in 2026: A year of fire, fury, fall and freeze",
+      "link": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+      "description": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained ...",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
       "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
       "description": "Tehran called for \"restraint\" on both sides after the apparent threat, which also extended to Prime Minister Ali al-Zaidi's financial interests and associates, and came as Iraq's U.S.-aligned government embarked on what a security source called a \"campaign of arrests\" targeting t...",
@@ -263,24 +303,14 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-      "description": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
-      "date": "Fri, 25 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Book by ex-RAW officer traces Munir’s rise to power, his growing influence in Pakistan",
-      "link": "https://www.thehindu.com/books/book-by-ex-raw-officer-traces-munirs-rise-to-power-his-growing-influence-in-pakistan/article71856340.ece",
-      "description": "The book highlights Asim Munir’s growing engagement with Iran, especially amid Washington’s renewed interest in the role of Pakistan in regional security",
-      "date": "Fri, 25 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Israeli army strikes high-profile Hezbollah military official",
+      "link": "https://tass.com/world/2241541",
+      "description": "The Israel Defense Forces struck a senior terrorist in the military wing of Hezbollah's terror organization in the Lebanon Mountain area in order to remove an immediate threat",
+      "date": "Sat, 26 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
       "title": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
@@ -307,16 +337,6 @@
       "link": "https://tass.com/world/2241437",
       "description": "Abbas Araghchi added that Iran has not seen any significant initiatives from Washington since the midterm elections",
       "date": "Sat, 26 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Iraq-based militia says it attacked US base in Kuwait",
-      "link": "https://tass.com/world/2241423",
-      "description": "Kataib Hezbollah said that the attack was performed \"in response to aggressive US moves against Iraq,\" namely \"an attack on a vehicle in the Al Batha area of Iraq's Dhi Qar province\"",
-      "date": "Fri, 25 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
