@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-26 13:52 UTC",
+  "updated": "2026-12-26 18:31 UTC",
   "total": 32,
   "stories": [
+    {
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "description": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "NPR News",
+      "region": "us",
+      "color": "#3a86ff",
+      "bias": "Low"
+    },
     {
       "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
       "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
@@ -123,6 +133,26 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "description": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "description": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
       "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
       "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
       "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
@@ -133,34 +163,14 @@
       "bias": "Medium"
     },
     {
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-      "description": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+      "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group's threats",
+      "link": "https://www.dawn.com/news/2053946/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-groups-threats",
+      "description": "Iraq’s Counter-Terrorism Service vowed on Saturday to respond “with an iron fist” to any security threats after the pro-Iran armed group Kataeb Hezbollah warned Baghdad residents to move away from the US embassy. Tehran called for “restraint” on both sides after the apparent thre...",
       "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "description": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-      "description": "The Lebanese political system could once again be in a period of transition, analysts say.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
       "title": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
@@ -213,11 +223,21 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
-      "link": "https://www.dawn.com/news/2053463/air-india-expands-mumbai-international-operations-to-offset-pakistan-airspace-closure",
-      "description": "Air India will significantly expand its international operations from Mumbai to offset operational challenges and costs arising from Pakistan’s closure of airspace to Indian carriers. The carrier’s international routes have come under pressure from the Iran war and the Pakistan a...",
-      "date": "Thu, 24 Dec 2026",
-      "source": "Dawn",
+      "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
+      "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
+      "description": "Tehran called for \"restraint\" on both sides after the apparent threat, which also extended to Prime Minister Ali al-Zaidi's financial interests and associates, and came as Iraq's U.S.-aligned government embarked on what a security source called a \"campaign of arrests\" targeting t...",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+      "description": "The Houthis have stepped ‌up their efforts to seize Taiz and said ​this week they had captured Mount al-Arous overlooking the government-controlled city",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -256,26 +276,6 @@
       "title": "Book by ex-RAW officer traces Munir’s rise to power, his growing influence in Pakistan",
       "link": "https://www.thehindu.com/books/book-by-ex-raw-officer-traces-munirs-rise-to-power-his-growing-influence-in-pakistan/article71856340.ece",
       "description": "The book highlights Asim Munir’s growing engagement with Iran, especially amid Washington’s renewed interest in the role of Pakistan in regional security",
-      "date": "Fri, 25 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
-      "link": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
-      "description": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas",
-      "date": "Fri, 25 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
-      "link": "https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece",
-      "description": "Between calls, he used comments to reporters to threaten Tehran: “If they don't behave, they're not gonna be around too long. Terrible thing to say at Christmas time”",
       "date": "Fri, 25 Dec 2026",
       "source": "The Hindu",
       "region": "me",
