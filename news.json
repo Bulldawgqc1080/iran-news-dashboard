@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-26 06:51 UTC",
-  "total": 28,
+  "updated": "2026-12-26 13:52 UTC",
+  "total": 32,
   "stories": [
+    {
+      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+      "description": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "NPR News",
+      "region": "us",
+      "color": "#3a86ff",
+      "bias": "Low"
+    },
     {
       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
@@ -103,6 +113,36 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Ex PM Hasina to return to Bangladesh on Monday",
+      "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+      "description": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangla...",
+      "date": "Sat, 26 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+      "description": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
       "title": "War and inflation define uncertain future prospects for Iranians",
       "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
       "description": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
@@ -123,24 +163,14 @@
       "bias": "Medium"
     },
     {
-      "title": "Iranians mark Christmas amid war and economic hardship",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-      "description": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+      "title": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+      "link": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes",
+      "description": "Former Israeli prime minister Benjamin Netanyahu called for a new protest against his successor Gadi Eisenkot in Tel Aviv on Saturday evening, raising fears of fresh unrest a week after demonstrations that descended into violence. Netanyahu, turfed out of office this month follow...",
       "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "description": "Iran&#039;s Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
       "title": "Israeli PM speaks with top Democrats to reset relations",
@@ -193,11 +223,21 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Hezbollah blocks Beirut roads for hours",
-      "link": "https://www.dawn.com/news/2053409/hezbollah-blocks-beirut-roads-for-hours",
-      "description": "BEIRUT: Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping up their protests against the government’s bid to disarm the Iran-backed militant movement. The roadblocks were among the most extensive since the protests began three weeks ago, with passeng...",
-      "date": "Thu, 24 Dec 2026",
-      "source": "Dawn",
+      "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+      "link": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+      "description": "The Lebanese government is seeking to disarm the group, which opposes the effort and has cast its current stand-off with the authorities in existential terms",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+      "link": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
+      "description": "Successive governments in Baghdad have sought to maintain a delicate balance in their relations with the U.S. and Iran, a task that has become harder than ever since the outbreak of war between them",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -243,14 +283,14 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Lebanon on the brink: On the protests by Hezbollah",
-      "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-      "description": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
-      "date": "Thu, 24 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
+      "link": "https://tass.com/world/2241505",
+      "description": "The IRGC Navy warned vessel owners and shipping lines that the entire Hormuz Strain is under control of the Iranian military",
+      "date": "Sat, 26 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
       "title": "Russia-Iran relations remain at high level — top Iranian diplomat",
