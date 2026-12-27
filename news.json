@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 22:31 UTC",
-  "total": 34,
+  "updated": "2026-12-27 02:04 UTC",
+  "total": 36,
   "stories": [
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -26,16 +26,16 @@
       "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "date": "Sat, 26 Dec 2026",
+      "date": "Sun, 27 Dec 2026",
       "source": "BBC",
       "region": "eu",
       "color": "#06d6a0",
       "bias": "Low-Med"
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "date": "Sat, 26 Dec 2026",
       "source": "BBC",
       "region": "eu",
@@ -143,6 +143,36 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "description": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "description": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "description": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "date": "Sat, 26 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
       "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
       "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
@@ -166,16 +196,6 @@
       "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
       "description": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-      "description": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
       "date": "Sat, 26 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -243,9 +263,19 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Israeli military says it struck senior Hezbollah member",
+      "title": "Israeli military says it struck Hezbollah’s chief of staff",
       "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
       "description": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+      "date": "Sat, 26 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+      "description": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
       "date": "Sat, 26 Dec 2026",
       "source": "The Hindu",
       "region": "me",
@@ -293,14 +323,24 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
-      "link": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
-      "description": "Successive governments in Baghdad have sought to maintain a delicate balance in their relations with the U.S. and Iran, a task that has become harder than ever since the outbreak of war between them",
+      "title": "Lebanese Armed Forces demanded Hezbollah reopen highway to Beirut Airport",
+      "link": "https://tass.com/world/2241571",
+      "description": "According to the TV channel, otherwise, the military threatened to use force against the Shiite organization",
+      "date": "Sun, 27 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
+      "title": "IDF removes claim of Hezbollah chief of staff's elimination from strike statement",
+      "link": "https://tass.com/world/2241557",
+      "description": "The Israel Defense Forces press service also updated that the strike was carried out in the Mount Lebanon area",
       "date": "Sat, 26 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
       "title": "Israeli army strikes high-profile Hezbollah military official",
@@ -316,26 +356,6 @@
       "title": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
       "link": "https://tass.com/world/2241505",
       "description": "The IRGC Navy warned vessel owners and shipping lines that the entire Hormuz Strain is under control of the Iranian military",
-      "date": "Sat, 26 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Russia-Iran relations remain at high level — top Iranian diplomat",
-      "link": "https://tass.com/world/2241457",
-      "description": "Abbas Araghchi noted that Moscow and Tehran engage in regular political consultations",
-      "date": "Sat, 26 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
-      "link": "https://tass.com/world/2241437",
-      "description": "Abbas Araghchi added that Iran has not seen any significant initiatives from Washington since the midterm elections",
       "date": "Sat, 26 Dec 2026",
       "source": "TASS",
       "region": "ru",
