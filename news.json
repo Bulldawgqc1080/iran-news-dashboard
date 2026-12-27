@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-27 09:37 UTC",
-  "total": 37,
+  "updated": "2026-12-27 16:43 UTC",
+  "total": 41,
   "stories": [
+    {
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "description": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "NPR News",
+      "region": "us",
+      "color": "#3a86ff",
+      "bias": "Low"
+    },
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
@@ -23,7 +33,7 @@
       "bias": "Low"
     },
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "date": "Sun, 27 Dec 2026",
@@ -123,9 +133,29 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+      "title": "Hezbollah commander killed near Beirut",
+      "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "description": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah c...",
+      "date": "Sun, 27 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+      "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+      "description": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah c...",
+      "date": "Sun, 27 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
       "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-      "description": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon ...",
+      "description": "The head of Hezbollah's executive council, Ali Damoush, said Sunday that Israel's killing of the group's military commander Mohammad Ali Sharaf the previous day would have “dangerous consequences” for Lebanon and the region. Earlier, the Israeli military also said it struck two H...",
       "date": "Sun, 27 Dec 2026",
       "source": "France 24",
       "region": "eu",
@@ -143,74 +173,94 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Ex PM Hasina to return to Bangladesh on Monday",
-      "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-      "description": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangla...",
-      "date": "Sat, 26 Dec 2026",
-      "source": "France 24",
-      "region": "eu",
-      "color": "#06d6a0",
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+      "description": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "description": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "description": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+      "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+      "description": "Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+      "description": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "description": "President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+      "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "description": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after claiming to kill Hezbollah commander",
+      "link": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-claiming-to-kill-hezbollah-commander",
+      "description": "Israel carried out a series of airstrikes on Sunday in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, security officials and witnesses told Reuters, a day after it killed the group’s military commander. The strikes mark an escalation in Israeli military action in Lebanon...",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Dawn",
+      "region": "me",
+      "color": "#22bb77",
       "bias": "Low-Med"
-    },
-    {
-      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-      "description": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "date": "Sun, 27 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-      "date": "Sun, 27 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-      "description": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
-      "date": "Sun, 27 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
-      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "description": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
-      "date": "Sun, 27 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "description": "Strikes on commercial shipping continue as Iran says vessels &#039;in prohibited zone&#039; hit naval mines in key waterway.",
-      "date": "Sun, 27 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-      "description": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
     },
     {
       "title": "Israeli military kills Hezbollah commander, group says",
@@ -263,11 +313,31 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iran keeps Hormuz open for China",
-      "link": "https://www.dawn.com/news/2053850/iran-keeps-hormuz-open-for-china",
-      "description": "TEHRAN: Iran took measures to ensure Chin­ese ships sailed safely through the strategic Str­ait of Hormuz during the war with the United States, the country’s chief negotiator said according to state media on Friday. The Middle East war began with US and Israeli strikes on Iran i...",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Dawn",
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "link": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
+      "description": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away",
+      "date": "Sun, 27 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+      "link": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
+      "description": "The strikes mark an escalation in Israeli military action ‌in Lebanon ⁠since Prime Minister Gadi Eisenkot took office earlier this month",
+      "date": "Sun, 27 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iran says it will continue nuclear activities 'stronger than before'",
+      "link": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+      "description": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+      "date": "Sun, 27 Dec 2026",
+      "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
       "bias": "Low-Med"
@@ -303,34 +373,24 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
-      "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
-      "description": "Tehran called for \"restraint\" on both sides after the apparent threat, which also extended to Prime Minister Ali al-Zaidi's financial interests and associates, and came as Iraq's U.S.-aligned government embarked on what a security source called a \"campaign of arrests\" targeting t...",
-      "date": "Sat, 26 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Israeli warplanes deliver at least 10 strikes on Lebanon’s eastern regions",
+      "link": "https://tass.com/world/2241707",
+      "description": "During one of the attacks, a car was destroyed and two civil defense personnel were wounded",
+      "date": "Sun, 27 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
-      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-      "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
-      "description": "The Houthis have stepped ‌up their efforts to seize Taiz and said ​this week they had captured Mount al-Arous overlooking the government-controlled city",
-      "date": "Sat, 26 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-      "link": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-      "description": "The Lebanese government is seeking to disarm the group, which opposes the effort and has cast its current stand-off with the authorities in existential terms",
-      "date": "Sat, 26 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
+      "title": "Israel attacks warehouse, Hezbollah military facility in east Lebanon — IDF",
+      "link": "https://tass.com/world/2241705",
+      "description": "According to the Israel Defense Forces, ‘the facility contained a ready-to-fire launcher and numerous weapons.\"",
+      "date": "Sun, 27 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
     },
     {
       "title": "Hezbollah confirmes death of its commander in Israeli airstrike",
@@ -347,26 +407,6 @@
       "link": "https://tass.com/world/2241571",
       "description": "According to the TV channel, otherwise, the military threatened to use force against the Shiite organization",
       "date": "Sun, 27 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "IDF removes claim of Hezbollah chief of staff's elimination from strike statement",
-      "link": "https://tass.com/world/2241557",
-      "description": "The Israel Defense Forces press service also updated that the strike was carried out in the Mount Lebanon area",
-      "date": "Sat, 26 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Israeli army strikes high-profile Hezbollah military official",
-      "link": "https://tass.com/world/2241541",
-      "description": "The Israel Defense Forces struck a senior terrorist in the military wing of Hezbollah's terror organization in the Lebanon Mountain area in order to remove an immediate threat",
-      "date": "Sat, 26 Dec 2026",
       "source": "TASS",
       "region": "ru",
       "color": "#cc4444",
