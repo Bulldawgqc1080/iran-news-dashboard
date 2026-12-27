@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T08:37:30.212Z",
+  "lastUpdated": "2026-12-27T15:59:40.711Z",
   "operation": {
     "name": "Operation Epic Fury",
     "start": "2026-02-28T00:00:00Z"
@@ -9,13 +9,13 @@
     "baselineWindowDays": 6,
     "ongoingPerDayUsd": 1000000000,
     "method": "baseline_plus_daily_burn",
-    "estimatedTotalUsd": 307659377454
+    "estimatedTotalUsd": 307966443414
   },
   "casualties": {
     "us": {
       "killed": {
         "value": 13,
-        "asOf": "2026-12-27T08:37:30.212Z",
+        "asOf": "2026-12-27T15:59:40.711Z",
         "sourceId": "dod-centcom-rss",
         "confidence": "high"
       },
@@ -66,11 +66,11 @@
     }
   },
   "energy": {
-    "usGasNationalAvgUsd": 3.3508,
-    "usGasChangeSinceStartUsd": -0.61,
+    "usGasNationalAvgUsd": 3.3413,
+    "usGasChangeSinceStartUsd": -0.62,
     "brentUsdPerBbl": 90.8,
     "brentChangePct24h": 0.17,
-    "asOf": "2026-12-27T08:37:29.961Z",
+    "asOf": "2026-12-27T15:59:39.397Z",
     "gasSeriesDate": "2026-12-27",
     "gasBaselineDate": "2026-03-02",
     "gasSource": "aaa-national-average",
@@ -80,7 +80,7 @@
     "gasMethod": "daily_snapshot"
   },
   "quality": {
-    "generatedAt": "2026-12-27T08:37:30.212Z",
+    "generatedAt": "2026-12-27T15:59:40.711Z",
     "staleThresholdHours": 48,
     "casualties": {
       "usStale": false,
