@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 02:04 UTC",
-  "total": 36,
+  "updated": "2026-12-27 09:37 UTC",
+  "total": 37,
   "stories": [
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -23,7 +23,7 @@
       "bias": "Low"
     },
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "date": "Sun, 27 Dec 2026",
@@ -33,10 +33,10 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "date": "Sat, 26 Dec 2026",
+      "date": "Sun, 27 Dec 2026",
       "source": "BBC",
       "region": "eu",
       "color": "#06d6a0",
@@ -123,6 +123,16 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+      "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+      "description": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon ...",
+      "date": "Sun, 27 Dec 2026",
+      "source": "France 24",
+      "region": "eu",
+      "color": "#06d6a0",
+      "bias": "Low-Med"
+    },
+    {
       "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
       "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
       "description": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests ...",
@@ -143,9 +153,9 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "description": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "link": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+      "description": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
       "date": "Sun, 27 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -153,9 +163,39 @@
       "bias": "Medium"
     },
     {
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "description": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "description": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Al Jazeera",
+      "region": "me",
+      "color": "#ffbe0b",
+      "bias": "Medium"
+    },
+    {
+      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "description": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "description": "Strikes on commercial shipping continue as Iran says vessels &#039;in prohibited zone&#039; hit naval mines in key waterway.",
       "date": "Sun, 27 Dec 2026",
       "source": "Al Jazeera",
       "region": "me",
@@ -173,34 +213,14 @@
       "bias": "Medium"
     },
     {
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
+      "title": "Israeli military kills Hezbollah commander, group says",
+      "link": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says",
+      "description": "The Israeli military killed Hezbollah’s military commander south of Beirut, the group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s strike in the Mount Lebanon area was the closest to the capital, Beirut, since Israel...",
+      "date": "Sun, 27 Dec 2026",
+      "source": "Dawn",
       "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "description": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
-    },
-    {
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "description": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "date": "Sat, 26 Dec 2026",
-      "source": "Al Jazeera",
-      "region": "me",
-      "color": "#ffbe0b",
-      "bias": "Medium"
+      "color": "#22bb77",
+      "bias": "Low-Med"
     },
     {
       "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group's threats",
@@ -253,30 +273,10 @@
       "bias": "Low-Med"
     },
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
-      "description": "US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China’s access to ​advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world’s two biggest ‌economie...",
-      "date": "Fri, 25 Dec 2026",
-      "source": "Dawn",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Israeli military says it struck Hezbollah’s chief of staff",
+      "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
       "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
       "description": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
-      "date": "Sat, 26 Dec 2026",
-      "source": "The Hindu",
-      "region": "me",
-      "color": "#22bb77",
-      "bias": "Low-Med"
-    },
-    {
-      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-      "description": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
-      "date": "Sat, 26 Dec 2026",
+      "date": "Sun, 27 Dec 2026",
       "source": "The Hindu",
       "region": "me",
       "color": "#22bb77",
@@ -286,6 +286,16 @@
       "title": "World in 2026: A year of fire, fury, fall and freeze",
       "link": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
       "description": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained ...",
+      "date": "Sun, 27 Dec 2026",
+      "source": "The Hindu",
+      "region": "me",
+      "color": "#22bb77",
+      "bias": "Low-Med"
+    },
+    {
+      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+      "description": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
       "date": "Sat, 26 Dec 2026",
       "source": "The Hindu",
       "region": "me",
@@ -323,6 +333,16 @@
       "bias": "Low-Med"
     },
     {
+      "title": "Hezbollah confirmes death of its commander in Israeli airstrike",
+      "link": "https://tass.com/world/2241623",
+      "description": "According to the Shia group, the assassinated commander Bilal Abu Issa laid the foundation \"for the restoration, development, and strengthening of the resistance’s capabilities following the two recent wars\"",
+      "date": "Sun, 27 Dec 2026",
+      "source": "TASS",
+      "region": "ru",
+      "color": "#cc4444",
+      "bias": "Very High"
+    },
+    {
       "title": "Lebanese Armed Forces demanded Hezbollah reopen highway to Beirut Airport",
       "link": "https://tass.com/world/2241571",
       "description": "According to the TV channel, otherwise, the military threatened to use force against the Shiite organization",
@@ -346,16 +366,6 @@
       "title": "Israeli army strikes high-profile Hezbollah military official",
       "link": "https://tass.com/world/2241541",
       "description": "The Israel Defense Forces struck a senior terrorist in the military wing of Hezbollah's terror organization in the Lebanon Mountain area in order to remove an immediate threat",
-      "date": "Sat, 26 Dec 2026",
-      "source": "TASS",
-      "region": "ru",
-      "color": "#cc4444",
-      "bias": "Very High"
-    },
-    {
-      "title": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
-      "link": "https://tass.com/world/2241505",
-      "description": "The IRGC Navy warned vessel owners and shipping lines that the entire Hormuz Strain is under control of the Iranian military",
       "date": "Sat, 26 Dec 2026",
       "source": "TASS",
       "region": "ru",

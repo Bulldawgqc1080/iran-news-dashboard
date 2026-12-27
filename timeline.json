@@ -1,25 +1,27 @@
 {
-  "updated": "2026-12-27 02:04 UTC",
-  "total": 8,
+  "updated": "2026-12-27 09:37 UTC",
+  "total": 7,
   "events": [
     {
       "date": "2026-12-27",
       "dateDisplay": "Dec 27, 2026",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "sources": [
-        "BBC"
+        "BBC",
+        "Al Jazeera",
+        "France 24"
       ],
-      "sourceCount": 1,
-      "type": "framing"
+      "sourceCount": 3,
+      "type": "fact"
     },
     {
       "date": "2026-12-26",
       "dateDisplay": "Dec 26, 2026",
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
       "sources": [
-        "Al Jazeera"
+        "NPR News"
       ],
       "sourceCount": 1,
       "type": "framing"
@@ -73,17 +75,6 @@
       "dateDisplay": "Dec 16, 2026",
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        "BBC"
-      ],
-      "sourceCount": 1,
-      "type": "framing"
-    },
-    {
-      "date": "2026-11-27",
-      "dateDisplay": "Nov 27, 2026",
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "sources": [
         "BBC"
       ],
