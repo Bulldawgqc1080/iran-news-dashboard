@@ -1,17 +1,19 @@
 {
-  "updated": "2027-01-02 00:58 UTC",
+  "updated": "2027-01-02 07:28 UTC",
   "total": 8,
   "events": [
     {
       "date": "2027-01-02",
       "dateDisplay": "Jan 02, 2027",
-      "title": "Explosions reported in Tel Aviv and Jerusalem",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "sources": [
-        "Al Jazeera"
+        "BBC",
+        "Al Jazeera",
+        "France 24"
       ],
-      "sourceCount": 1,
-      "type": "framing"
+      "sourceCount": 3,
+      "type": "fact"
     },
     {
       "date": "2027-01-01",
@@ -39,8 +41,8 @@
     {
       "date": "2026-12-27",
       "dateDisplay": "Dec 27, 2026",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
       "sources": [
         "BBC"
       ],
